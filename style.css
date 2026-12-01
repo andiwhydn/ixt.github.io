@@ -184,3 +184,38 @@ footer a { margin: 0 10px; color: #555; }
     font-weight: bold;
     color: #0066cc;
 }
+
+/* Navigasi Rata Tengah di Layar Kecil */
+@media (max-width: 768px) {
+    .header-inner {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav a {
+        text-align: center;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
